@@ -1,0 +1,10 @@
+
+
+
+
+START 
+  |
+  |
+Generate random shape
+
+
